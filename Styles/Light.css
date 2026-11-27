@@ -1,0 +1,104 @@
+/* Author: Pierogi Dev | Theme: Light */
+body {
+  background-color: #FAFAFA; /* Light background */
+  color: #52525B;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 10px 20px;
+}
+
+/* Texts */
+h1 {
+  color: #18181B;
+  line-height: 1.15;
+  font-size: 40px;
+  max-width: 20ch;
+  margin-bottom: 22px;
+  
+}
+  
+h2 {
+  color: #27272A;
+  line-height: 1.25;
+  font-size: 26px;
+  max-width: 40ch;
+  margin-bottom: 14px;
+}
+
+p {
+  color: #52525B;
+  line-height: 1.6;
+  font-size: 17px;
+  max-width: 65ch;
+  margin-bottom: 16px;
+}
+
+a {
+  color: #3F3F46;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  transition: color 0.2 ease;
+}
+
+a:hover {
+  color: #2563EB;
+}
+  
+/* Sections */
+section {
+  background-color: #F8FAFC;
+  border: 1px solid #E4E4E7;
+  border-radius: 8px;
+  padding: 24px;
+  margin-bottom: 64px
+}
+
+/* Footer */
+footer {
+  border-top: 1px solid #E4E4E7;
+  background-color: #FAFAFA;
+  padding: 40px 20px;
+  margin-top: 64px;
+  color: #71717A;
+  font-size: 14px;
+  text-align: center;
+}
+
+footer a {
+  color: #52525B;
+  text-decoration: none;
+  margin: 0 12px;
+  transition: color 0.2 ease;
+}
+
+footer a:hover {
+  color: #18181B;
+}
+
+/* Lists */
+ul {
+  padding-left: 20px;
+  margin-bottom: 16px;
+  max-width: 65ch;
+}
+
+li {
+  color: #3F3F46;
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 8px;
+  list-style-type: disc;
+}
+
+li::marker {
+  color: #2563EB;
+}
+
+/* Header */
+header {
+  border-bottom: 1px solid #E4E4E7;
+  background-color: #FFFFFF;
+  padding: 16px 20px;
+  margin-bottom: 48px;
+}
